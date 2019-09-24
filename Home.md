@@ -26,6 +26,14 @@ Alternatively you can map out the US_ENGLISH keystrokes to the corresponding NOR
 ## To get the script on to your duck
 [Arduino IDE](https://www.arduino.cc/download_handler.php)
 
+1. Write / Paste converted code
+2. Verify the code
+3. Compile ("Push" to arduino device) 
+
+**NB!!!** the script will execute after compile is done
+
+![](https://github.com/datasnoken/duckies/blob/master/arduinoIDE.PNG)
+
 
 
 ## Tips
